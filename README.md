@@ -11,7 +11,7 @@ I'm an AI Engineering student at Hacettepe University, Ankara. I'm interested in
 
 ## 🎓 Certificates & activities
 
-- **AI & Machine Learning Module** (Data Analysis School), YÖK, 2026
+- **AI & Machine Learning Module** (Veri Analizi Okulu), YÖK, 2026
 - **Social Media Committee Member**, Hacettepe Üniversitesi Sinema ve Video Topluluğu (Oct 2025 – May 2026)
 
 ## 📂 Projects
@@ -20,12 +20,6 @@ I'm an AI Engineering student at Hacettepe University, Ankara. I'm interested in
 |---|---|---|
 | [Digren](https://github.com/aardasimsek/digren) | Side project: a retro camera app for iOS and Android with film-style colour filters and a date stamp | Flutter, Dart |
 
-More AI and machine learning projects coming soon.
-
-## 🌱 Right now
+## Right now
 
 - Learning more about machine learning and image processing
-
-## 📫 Contact
-
-- LinkedIn: [linkedin.com/in/aardasimsek](https://www.linkedin.com/in/aardasimsek)

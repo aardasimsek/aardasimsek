@@ -6,7 +6,7 @@ I'm an AI Engineering student at Hacettepe University, Ankara. I'm interested in
 
 - **Languages:** Python, C++, SQL, Dart
 - **Libraries & Frameworks:** NumPy, Pandas, Scikit-learn, Flutter
-- **Tools:** Git, Jupyter Notebook, VS Code, Figma
+- **Tools:** Git, Jupyter Notebook, VS Code
 - **Other:** Machine learning, image processing, graphic design
 
 ## 🎓 Certificates & activities

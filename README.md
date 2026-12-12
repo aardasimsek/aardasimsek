@@ -18,7 +18,7 @@ I'm an AI Engineering student at Hacettepe University, Ankara. I'm interested in
 
 | Project | Description | Tools |
 |---|---|---|
-| [Digren](https://github.com/aardasimsek/digren) | Side project: a retro camera app for iOS and Android with film-style colour filters and a date stamp | Flutter, Dart |
+| [Digren](https://github.com/aardasimsek/digren) | Side project: a retro camera app with film-style colour filters and a date stamp | Flutter, Dart |
 
 ## Right now
 

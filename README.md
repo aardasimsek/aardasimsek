@@ -9,7 +9,7 @@ I'm an AI Engineering student at Hacettepe University, Ankara. I'm interested in
 - **Tools:** Git, Jupyter Notebook, VS Code
 - **Other:** Machine learning, image processing, graphic design
 
-## 🎓 Certificates & activities
+## 🎓 Certificates & Activities
 
 - **AI & Machine Learning Module** (Veri Analizi Okulu), YÖK, 2026
 - **Social Media Committee Member**, Hacettepe Üniversitesi Sinema ve Video Topluluğu (Oct 2025 – May 2026)
